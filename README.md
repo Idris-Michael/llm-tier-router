@@ -1,5 +1,9 @@
 # llm-tier-router
 
+![Ecosystem: Claude Code / MCP](https://img.shields.io/badge/ecosystem-Claude%20Code%20%2F%20MCP-D97757)
+
+> **Sandbox mode:** Partly. The scorer runs on a free local model; the paid tiers need API keys and are skipped without them.
+
 **Send each LLM request to the cheapest model that can handle it.** A free local model scores how hard the request is, code picks the model tier, and every call is costed and logged.
 
 Most AI spend goes on simple requests sent to frontier models: a greeting, an email to extract, a date to work out. This router keeps those on cheap models and sends only the hard ones to the frontier, then measures what that saved and what it cost in quality.
